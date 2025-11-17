@@ -1,6 +1,19 @@
 {
-  "ABC-001": {
-    "user": "chw21354",
-    "expire": "2099-12-31"
-  }
+  "active": true,
+  "message": "By教主 作者QQ3698091617",
+  "keys": [
+    {
+      "key": "JYC-9CGN-IXCX-ECR7-8KBG",
+      "type": "day",
+      "days": 30,
+      "created_time": "2025/11/18 上午12:00:50",
+      "status": "unused",
+      "user_id": "",
+      "activate_time": "",
+      "expire_time": ""
+    }
+  ],
+  "users": [],
+  "version": "2.0.0",
+  "last_updated": "2025/11/18 上午12:00:50"
 }
